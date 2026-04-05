@@ -1,0 +1,10 @@
+=== Trend Follow (single run) ===
+Ticker: SPY | Range: 2020-01-01 -> None
+Cash: 10000.00 | Commission: 0.001 | Leverage: 1.0 | Short: True
+Exposure cap (requested): 2.0 | Exposure cap (used): 1.0
+Sharpe Ratio (annualised): -0.2059565291412419
+Annualised Return %: -0.30491778058951297
+Hit Ratio: 0.3447143795141169
+Max Drawdown %: 27.58
+Calmar Ratio: -0.011055575294369523
+Plot saved -> outputs\trend_follow_SPY_20260126_182257.png

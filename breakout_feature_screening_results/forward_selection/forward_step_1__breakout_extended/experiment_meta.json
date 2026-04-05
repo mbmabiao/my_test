@@ -1,0 +1,15 @@
+{
+  "experiment_name": "forward_step_1__breakout_extended",
+  "num_features": 7,
+  "feature_columns": [
+    "breakout_pct_high_60",
+    "breakout_pct_high_120",
+    "is_close_breakout_60",
+    "is_close_breakout_120",
+    "dist_to_high_10",
+    "dist_to_high_60",
+    "dist_to_low_20"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.3
+}

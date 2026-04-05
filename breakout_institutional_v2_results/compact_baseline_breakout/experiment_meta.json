@@ -1,0 +1,12 @@
+{
+  "experiment_name": "compact_baseline_breakout",
+  "num_features": 4,
+  "feature_columns": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.3
+}

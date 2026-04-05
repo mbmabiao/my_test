@@ -1,0 +1,9 @@
+{
+  "experiment_name": "single__bb_width",
+  "num_features": 1,
+  "feature_columns": [
+    "bb_width"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.35
+}

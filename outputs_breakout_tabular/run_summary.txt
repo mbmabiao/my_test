@@ -1,0 +1,31 @@
+A-share index breakout tabular classification run summary
+Model: XGBoost
+Best threshold: 0.2000
+
+split  n_samples  positive_rate  pred_positive_rate  accuracy  precision   recall       f1  roc_auc   pr_auc  tn  fp  fn  tp
+train        424       0.408019            0.483491  0.924528   0.843902 1.000000 0.915344 1.000000 1.000000 219  32   0 173
+valid         74       0.405405            0.486486  0.486486   0.388889 0.466667 0.424242 0.482576 0.390839  22  22  16  14
+ test        140       0.392857            0.635714  0.514286   0.426966 0.690909 0.527778 0.619679 0.547175  34  51  17  38
+
+Top feature importances:
+             feature  importance
+breakout_pct_high_60    0.067691
+ is_bullish_breakout    0.049314
+      rs_20_vs_index    0.049163
+     dist_to_high_60    0.046347
+              ret_20    0.042449
+          slope_ma60    0.041759
+ index_close_to_ma20    0.041331
+       close_to_ma60    0.040944
+               ret_1    0.038331
+        ma20_to_ma60    0.034321
+            body_pct    0.034231
+           atr_ratio    0.034180
+           close_pos    0.031633
+            bb_width    0.030794
+       vol_zscore_20    0.030458
+      lower_wick_pct    0.029582
+              ret_10    0.028091
+             range_5    0.028051
+          std_ret_10    0.027913
+      dist_to_low_20    0.027125

@@ -1,0 +1,9 @@
+{
+  "experiment_name": "single__atr_ratio",
+  "num_features": 1,
+  "feature_columns": [
+    "atr_ratio"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.3
+}

@@ -1,0 +1,55 @@
+---
+description: "统一的金融数据处理规则"
+globs: ["**/*.py"]
+alwaysApply: true
+---
+
+rules:
+  - name: "finance_data_handling_principles"
+    description: |
+      在所有涉及金融数据（股票/ETF价格、因子、指标等）的代码中，必须遵循以下大原则：
+
+      1. **一致性优先**
+         - 分析代码、预处理代码、策略回测代码必须使用相同的数据口径（例如全部基于前复权价格）。
+         - 严禁出现上游用 `Adj Close`，下游用 `Close` 的混用情况。
+         - 若有多个入口函数，必须调用统一的数据接口（如 `select_close_series()` 或 `load_ohlcv()`）。
+
+      2. **数据口径清晰**
+         - 收盘价必须使用 **前复权价格（Adj Close 或 auto_adjust=True 的 Close）**。
+         - 不能在不同股票、不同函数里出现不一致的列选择。
+         - 若数据源不提供所需列，必须报错或跳过该标的，而不是静默 fallback。
+
+      3. **禁止兜底/填充**
+         - 不允许用最后一列、随机列或常数来代替关键金融数据。
+         - 不允许用 0、前值、复制列来伪造缺失的价格或成交量。
+         - 缺失就是缺失，应报错或跳过，而不是自动修复。
+
+      4. **错误优先显式化**
+         - 遇到数据缺失、不符合预期时，必须抛出明确的错误或在日志中打印详细信息（包括 ticker）。
+         - 禁止静默容错，以避免用户不知道结果已被污染。
+
+      5. **禁止隐式修改数据**
+         - 不允许随意对价格数据做缩放、平移或归一化，除非分析逻辑明确要求（例如 log 转换、标准化）。
+         - 不允许为了“跑通”而改写源数据。
+
+      6. **日志与透明性**
+         - 任何数据丢弃、跳过、异常情况都必须在日志中明确记录。
+         - 用户必须能从日志中知道哪些标的被处理，哪些被跳过。
+
+      7. **原则优先于运行**
+         - 跑通代码不能凌驾于正确性之上。
+         - 如果无法保证数据口径正确，代码必须 fail-fast（快速失败），而不是生成错误的结果。
+
+    examples:
+      good: |
+        s = pd.to_numeric(df["Adj Close"], errors="coerce")
+        if s.isna().all():
+            raise ValueError(f"{ticker}: Adj Close 全部为空，跳过该标的")
+      bad: |
+        if "Adj Close" not in df.columns:
+            s = df["Close"]   # ❌ fallback，不允许
+        else:
+            s = df["Adj Close"]
+
+        if "Volume" not in df.columns:
+            df["Volume"] = 0  # ❌ 静默补零，不允许

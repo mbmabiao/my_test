@@ -1,0 +1,41 @@
+{
+  "compact_baseline_breakout": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20"
+  ],
+  "compact_breakout_plus_trend": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "close_to_ma20",
+    "close_to_ma60",
+    "ma10_to_ma20",
+    "slope_ma20"
+  ],
+  "compact_breakout_plus_volume_plus_trend": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "vol_ratio_20",
+    "vol_zscore_20",
+    "close_to_ma20",
+    "close_to_ma60",
+    "ma10_to_ma20",
+    "slope_ma20"
+  ],
+  "compact_breakout_plus_volatility_plus_relative_strength": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "atr_ratio",
+    "std_ret_10",
+    "bb_width",
+    "rs_20_vs_benchmark",
+    "relative_price_to_benchmark"
+  ]
+}

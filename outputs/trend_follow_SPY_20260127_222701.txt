@@ -1,0 +1,35 @@
+============================================================
+=== Trend Follow Backtest Report ===
+============================================================
+
+Ticker:                 SPY
+Date Range:             2020-01-01 -> latest
+Starting Cash:          $10,000.00
+Commission:             0.10%
+Short Selling:          Enabled
+
+--- Strategy Parameters ---
+Momentum Months:        6
+EWMA CoM:               60
+Holding Period Days:    21
+Exposure Cap (target):  2.0x (clips target to ±200%)
+Broker Leverage:        5.0x (enables margin/borrowing)
+Volatility Target:      20.0%
+Signal Long Threshold:  +0.00
+Signal Short Threshold: -0.00
+ATR Period:             14
+ATR Multiplier:         3.0
+
+--- Performance Metrics ---
+Sharpe Ratio (ann.):    0.447
+Annualized Return:      5.51%
+Total Return:           32.42%
+Hit Ratio:              39.76%
+Max Drawdown:           23.01%
+Calmar Ratio:           0.239
+
+--- Output Files ---
+Chart:                  outputs\trend_follow_SPY_20260127_222701.png
+Excel:                  outputs\trend_follow_SPY_20260127_222701.xlsx
+
+============================================================

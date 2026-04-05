@@ -1,0 +1,32 @@
+{
+  "experiment_name": "institutional_breakout_plus_cross_asset",
+  "num_features": 24,
+  "feature_columns": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "vol_ratio_20",
+    "vol_zscore_20",
+    "close_to_ma20",
+    "close_to_ma60",
+    "ma10_to_ma20",
+    "slope_ma20",
+    "rs_20_vs_benchmark",
+    "relative_price_to_benchmark",
+    "vix_ret_5",
+    "vix_close_to_ma20",
+    "uup_ret_5",
+    "tlt_ret_5",
+    "gld_ret_5",
+    "uso_ret_5",
+    "qqq_ret_5",
+    "iwm_ret_5",
+    "risk_on_confirmation_score",
+    "growth_vs_defensive_5",
+    "small_vs_bond_5",
+    "equity_vs_dollar_5"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.3
+}

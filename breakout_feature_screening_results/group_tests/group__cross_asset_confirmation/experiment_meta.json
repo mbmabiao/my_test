@@ -1,0 +1,24 @@
+{
+  "experiment_name": "group__cross_asset_confirmation",
+  "num_features": 16,
+  "feature_columns": [
+    "vix_ret_5",
+    "vix_close_to_ma20",
+    "uup_ret_5",
+    "tlt_ret_5",
+    "gld_ret_5",
+    "uso_ret_5",
+    "qqq_ret_5",
+    "iwm_ret_5",
+    "xlf_ret_5",
+    "smh_ret_5",
+    "risk_on_confirmation_score",
+    "growth_vs_defensive_5",
+    "small_vs_bond_5",
+    "equity_vs_dollar_5",
+    "semis_vs_market_5",
+    "financials_vs_market_5"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.3
+}

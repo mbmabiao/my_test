@@ -1,0 +1,12 @@
+mode: paper   # paper | live
+ib:
+  host: 127.0.0.1
+  port: 7497      # TWS-Paper 默认 7497；Live 常用 7496
+  client_id: 1
+symbols:
+  - YINN-STK-SMART-USD
+timeframe: minutes   # minutes|daily
+compression: 5       # 分钟线粒度（5=5min）
+cash: 10000
+stake: 10
+commission: 0.001    # 0.1% 手续费示例

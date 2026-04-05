@@ -1,0 +1,16 @@
+{
+  "experiment_name": "compact_breakout_plus_trend",
+  "num_features": 8,
+  "feature_columns": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "close_to_ma20",
+    "close_to_ma60",
+    "ma10_to_ma20",
+    "slope_ma20"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.35
+}

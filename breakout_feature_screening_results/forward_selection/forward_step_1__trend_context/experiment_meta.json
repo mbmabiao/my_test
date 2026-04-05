@@ -1,0 +1,18 @@
+{
+  "experiment_name": "forward_step_1__trend_context",
+  "num_features": 10,
+  "feature_columns": [
+    "close_to_ma10",
+    "close_to_ma20",
+    "close_to_ma60",
+    "close_to_ma120",
+    "ma5_to_ma20",
+    "ma10_to_ma20",
+    "ma20_to_ma60",
+    "slope_ma10",
+    "slope_ma20",
+    "slope_ma60"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.35
+}

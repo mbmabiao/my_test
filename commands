@@ -1,0 +1,14 @@
+python -m engine.screening.pool_builder --today 2023-12-31 --config configs\screening_pool.yaml
+
+python -m engine.backtest.test
+python -m engine.backtest.test --config configs/pairs_backtest.yaml
+
+
+python .\ran\xgb.py `
+--csv data\processed\000300_SS_factors.csv `
+--horizon 9 `
+--model_out models\xgb.pkl `
+--pred_out outputs\preds.csv `
+--imp_out outputs\features.csv `
+--threshold 0.6
+

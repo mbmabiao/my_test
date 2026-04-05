@@ -1,0 +1,22 @@
+{
+  "experiment_name": "relative_strength_plus_macro",
+  "num_features": 14,
+  "feature_columns": [
+    "rs_5_vs_benchmark",
+    "rs_20_vs_benchmark",
+    "rs_60_vs_benchmark",
+    "relative_price_to_benchmark",
+    "bm_close_to_ma20",
+    "bm_close_to_ma60",
+    "is_month_start_3d",
+    "is_month_end_3d",
+    "is_quarter_end_5d",
+    "is_opex_week_proxy",
+    "bm_gap_abs_zscore_60",
+    "vix_spike_event",
+    "benchmark_stress_event",
+    "macro_event_proxy_score"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.3
+}

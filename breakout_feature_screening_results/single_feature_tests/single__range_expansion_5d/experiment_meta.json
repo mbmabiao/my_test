@@ -1,0 +1,9 @@
+{
+  "experiment_name": "single__range_expansion_5d",
+  "num_features": 1,
+  "feature_columns": [
+    "range_expansion_5d"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.4
+}

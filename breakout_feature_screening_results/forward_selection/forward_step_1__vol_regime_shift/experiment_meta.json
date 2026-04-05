@@ -1,0 +1,17 @@
+{
+  "experiment_name": "forward_step_1__vol_regime_shift",
+  "num_features": 9,
+  "feature_columns": [
+    "atr_5_over_atr_20",
+    "std_ret_5_over_20",
+    "std_ret_10_over_60",
+    "bb_width_percentile_120",
+    "atr_ratio_zscore_60",
+    "vol_expansion_5d",
+    "range_expansion_5d",
+    "benchmark_vol_regime_shift",
+    "compression_then_expansion_proxy"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.3
+}

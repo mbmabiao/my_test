@@ -1,0 +1,35 @@
+============================================================
+=== Trend Follow Backtest Report ===
+============================================================
+
+Ticker:                 MCHI
+Date Range:             2020-01-01 -> latest
+Starting Cash:          $10,000.00
+Commission:             0.10%
+Short Selling:          Enabled
+
+--- Strategy Parameters ---
+Momentum Months:        6
+EWMA CoM:               60
+Holding Period Days:    21
+Exposure Cap (target):  2.0x (clips target to ±200%)
+Broker Leverage:        5.0x (enables margin/borrowing)
+Volatility Target:      20.0%
+Signal Long Threshold:  +0.05
+Signal Short Threshold: -0.05
+ATR Period:             14
+ATR Multiplier:         2.0
+
+--- Performance Metrics ---
+Sharpe Ratio (ann.):    -0.668
+Annualized Return:      -6.46%
+Total Return:           -40.33%
+Hit Ratio:              17.27%
+Max Drawdown:           39.73%
+Calmar Ratio:           -0.162
+
+--- Output Files ---
+Chart:                  outputs\trend_follow_MCHI_20260126_235856.png
+Excel:                  outputs\trend_follow_MCHI_20260126_235856.xlsx
+
+============================================================

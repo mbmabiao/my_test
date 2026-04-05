@@ -1,0 +1,22 @@
+{
+  "experiment_name": "breakout_plus_volatility",
+  "num_features": 14,
+  "feature_columns": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "breakout_pct_high_60",
+    "is_close_breakout_10",
+    "is_close_breakout_20",
+    "is_close_breakout_60",
+    "dist_to_high_20",
+    "dist_to_high_60",
+    "atr_ratio",
+    "range_5",
+    "range_10",
+    "std_ret_5",
+    "std_ret_10",
+    "bb_width"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.4
+}

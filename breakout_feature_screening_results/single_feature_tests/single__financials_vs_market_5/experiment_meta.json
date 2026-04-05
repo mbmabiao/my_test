@@ -1,0 +1,9 @@
+{
+  "experiment_name": "single__financials_vs_market_5",
+  "num_features": 1,
+  "feature_columns": [
+    "financials_vs_market_5"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.3
+}

@@ -1,0 +1,577 @@
+# Coarse screening pool configuration
+
+start: "2020-01-01"
+end: "2023-01-01" # to date if none
+
+universe:
+  # Either provide explicit pairs:
+  # explicit_combos:
+  #   - ["AAPL", "MSFT"]
+  #   - ["JPM", "BAC"]
+  # Or groups/tickers to combine:
+  groups:
+    Tech_Giants_and_Semiconductors:
+      enabled: false
+      tickers:
+        - NVDA    # NVIDIA CORP
+        - MSFT    # MICROSOFT CORP
+        - AAPL    # APPLE INC
+        - AVGO    # BROADCOM INC
+        - ORCL    # ORACLE CORP
+        - PLTR    # PALANTIR TECHNOLOGIES INC A
+        - CSCO    # CISCO SYSTEMS INC
+        - AMD     # ADVANCED MICRO DEVICES
+        - IBM     # INTL BUSINESS MACHINES CORP
+        - CRM     # SALESFORCE INC
+        - NOW     # SERVICENOW INC
+        - INTU    # INTUIT INC
+        - QCOM    # QUALCOMM INC
+        - MU      # MICRON TECHNOLOGY INC
+        - TXN     # TEXAS INSTRUMENTS INC
+        - ANET    # ARISTA NETWORKS INC
+        - ACN     # ACCENTURE PLC CL A
+        - ADBE    # ADOBE INC
+        - LRCX    # LAM RESEARCH CORP
+        - APH     # AMPHENOL CORP CL A
+        - AMAT    # APPLIED MATERIALS INC
+        - PANW    # PALO ALTO NETWORKS INC
+        - KLAC    # KLA CORP
+        - ADI     # ANALOG DEVICES INC
+        - CRWD    # CROWDSTRIKE HOLDINGS INC A
+        - INTC    # INTEL CORP
+        - CDNS    # CADENCE DESIGN SYS INC
+        - MSI     # MOTOROLA SOLUTIONS INC
+        - SNPS    # SYNOPSYS INC
+        - ADSK    # AUTODESK INC
+        - TEL     # TE CONNECTIVITY PLC
+        - GLW     # CORNING INC
+        - NXPI    # NXP SEMICONDUCTORS NV
+        - ROP     # ROPER TECHNOLOGIES INC
+        - FTNT    # FORTINET INC
+        - WDAY    # WORKDAY INC CLASS A
+        - STX     # SEAGATE TECHNOLOGY HOLDINGS
+        - MPWR    # MONOLITHIC POWER SYSTEMS INC
+        - FICO    # FAIR ISAAC CORP
+        - DELL    # DELL TECHNOLOGIES C
+        - MCHP    # MICROCHIP TECHNOLOGY INC
+        - CTSH    # COGNIZANT TECH SOLUTIONS A
+        - WDC     # WESTERN DIGITAL CORP
+        - HPE     # HEWLETT PACKARD ENTERPRISE
+        - KEYS    # KEYSIGHT TECHNOLOGIES INC
+        - HPQ     # HP INC
+        - TDY     # TELEDYNE TECHNOLOGIES INC
+        - DDOG    # DATADOG INC CLASS A
+        - NTAP    # NETAPP INC
+        - PTC     # PTC INC
+        - VRSN    # VERISIGN INC
+        - TYL     # TYLER TECHNOLOGIES INC
+        - JBL     # JABIL INC
+        - SMCI    # SUPER MICRO COMPUTER INC
+        - CDW     # CDW CORP/DE
+        - FSLR    # FIRST SOLAR INC
+        - GDDY    # GODADDY INC CLASS A
+        - ON      # ON SEMICONDUCTOR
+        - TRMB    # TRIMBLE INC
+        - FFIV    # F5 INC
+        - IT      # GARTNER INC
+        - TER     # TERADYNE INC
+        - GEN     # GEN DIGITAL INC
+        - ZBRA    # ZEBRA TECHNOLOGIES CORP CL A
+        - AKAM    # AKAMAI TECHNOLOGIES INC
+        - SWKS    # SKYWORKS SOLUTIONS INC
+        - EPAM    # EPAM SYSTEMS INC
+        - ENPH    # ENPHASE ENERGY INC
+
+    Financial_Select_Sector_SPDR_Fund (XLF):
+      enabled: true
+      tickers:
+        #- BRK.B   # BERKSHIRE HATHAWAY INC CL B
+        - JPM     # JPMORGAN CHASE + CO
+        - V       # VISA INC CLASS A SHARES
+        - MA      # MASTERCARD INC A
+        - BAC     # BANK OF AMERICA CORP
+        - WFC     # WELLS FARGO + CO
+        - GS      # GOLDMAN SACHS GROUP INC
+        - MS      # MORGAN STANLEY
+        - C       # CITIGROUP INC
+        - AXP     # AMERICAN EXPRESS CO
+        - SPGI    # S+P GLOBAL INC
+        - BLK     # BLACKROCK INC
+        - SCHW    # SCHWAB (CHARLES) CORP
+        - PGR     # PROGRESSIVE CORP
+        - COF     # CAPITAL ONE FINANCIAL CORP
+        - BX      # BLACKSTONE INC
+        - CB      # CHUBB LTD
+        - ICE     # INTERCONTINENTAL EXCHANGE IN
+        - MMC     # MARSH + MCLENNAN COS
+        - KKR     # KKR + CO INC
+        - CME     # CME GROUP INC
+        - AON     # AON PLC CLASS A
+        - MCO     # MOODY S CORP
+        - PNC     # PNC FINANCIAL SERVICES GROUP
+        - AJG     # ARTHUR J GALLAGHER + CO
+        - USB     # US BANCORP
+        - BK      # BANK OF NEW YORK MELLON CORP
+        - FI      # FISERV INC
+        - COIN    # COINBASE GLOBAL INC CLASS A
+        - PYPL    # PAYPAL HOLDINGS INC
+        - TRV     # TRAVELERS COS INC/THE
+        - APO     # APOLLO GLOBAL MANAGEMENT INC
+        - TFC     # TRUIST FINANCIAL CORP
+        - ALL     # ALLSTATE CORP
+        - AFL     # AFLAC INC
+        - AMP     # AMERIPRISE FINANCIAL INC
+        - AIG     # AMERICAN INTERNATIONAL GROUP
+        - MET     # METLIFE INC
+        - MSCI    # MSCI INC
+        - XYZ     # BLOCK INC (Square)
+        - NDAQ    # NASDAQ INC
+        - PRU     # PRUDENTIAL FINANCIAL INC
+        - HIG     # HARTFORD INSURANCE GROUP INC
+        - FIS     # FIDELITY NATIONAL INFO SERV
+        - ACGL    # ARCH CAPITAL GROUP LTD
+        - WTW     # WILLIS TOWERS WATSON PLC
+        - STT     # STATE STREET CORP
+        - MTB     # M + T BANK CORP
+        - RJF     # RAYMOND JAMES FINANCIAL INC
+        - FITB    # FIFTH THIRD BANCORP
+        - SYF     # SYNCHRONY FINANCIAL
+        - IBKR    # INTERACTIVE BROKERS GRO CL A
+        - BRO     # BROWN + BROWN INC
+        - HBAN    # HUNTINGTON BANCSHARES INC
+        - NTRS    # NORTHERN TRUST CORP
+        - CBOE    # CBOE GLOBAL MARKETS INC
+        - CINF    # CINCINNATI FINANCIAL CORP
+        - RF      # REGIONS FINANCIAL CORP
+        - TROW    # T ROWE PRICE GROUP INC
+        - CFG     # CITIZENS FINANCIAL GROUP
+        - WRB     # WR BERKLEY CORP
+        - CPAY    # CORPAY INC
+        - GPN     # GLOBAL PAYMENTS INC
+        - KEY     # KEYCORP
+        - L       # LOEWS CORP
+        - PFG     # PRINCIPAL FINANCIAL GROUP
+        - EG      # EVEREST GROUP LTD
+        - FDS     # FACTSET RESEARCH SYSTEMS INC
+        - GL      # GLOBE LIFE INC
+        - JKHY    # JACK HENRY + ASSOCIATES INC
+        - AIZ     # ASSURANT INC
+        - IVZ     # INVESCO LTD
+        - ERIE    # ERIE INDEMNITY COMPANY CL A
+        - BEN     # FRANKLIN RESOURCES INC
+        - MKTX    # MARKETAXESS HOLDINGS INC
+
+    Health_Care_Select_Sector_SPDR_Fund (XLV):
+      enabled: true
+      tickers:
+        - LLY     # ELI LILLY + CO
+        - JNJ     # JOHNSON + JOHNSON
+        - ABBV    # ABBVIE INC
+        - UNH     # UNITEDHEALTH GROUP INC
+        - ABT     # ABBOTT LABORATORIES
+        - MRK     # MERCK + CO. INC.
+        - TMO     # THERMO FISHER SCIENTIFIC INC
+        - ISRG    # INTUITIVE SURGICAL INC
+        - BSX     # BOSTON SCIENTIFIC CORP
+        - AMGN    # AMGEN INC
+        - GILD    # GILEAD SCIENCES INC
+        - PFE     # PFIZER INC
+        - SYK     # STRYKER CORP
+        - DHR     # DANAHER CORP
+        - MDT     # MEDTRONIC PLC
+        - VRTX    # VERTEX PHARMACEUTICALS INC
+        - BMY     # BRISTOL MYERS SQUIBB CO
+        - CVS     # CVS HEALTH CORP
+        - MCK     # MCKESSON CORP
+        - CI      # THE CIGNA GROUP
+        - ELV     # ELEVANCE HEALTH INC
+        - HCA     # HCA HEALTHCARE INC
+        - ZTS     # ZOETIS INC
+        - REGN    # REGENERON PHARMACEUTICALS
+        - BDX     # BECTON DICKINSON AND CO
+        - COR     # CENCORA INC
+        - IDXX    # IDEXX LABORATORIES INC
+        - EW      # EDWARDS LIFESCIENCES CORP
+        - RMD     # RESMED INC
+        - CAH     # CARDINAL HEALTH INC
+        - A       # AGILENT TECHNOLOGIES INC
+        - GEHC    # GE HEALTHCARE TECHNOLOGY
+        - HUM     # HUMANA INC
+        - IQV     # IQVIA HOLDINGS INC
+        - DXCM    # DEXCOM INC
+        - MTD     # METTLER TOLEDO INTERNATIONAL
+        - STE     # STERIS PLC
+        - PODD    # INSULET CORP
+        - LH      # LABCORP HOLDINGS INC
+        - BIIB    # BIOGEN INC
+        - ZBH     # ZIMMER BIOMET HOLDINGS INC
+        - DGX     # QUEST DIAGNOSTICS INC
+        - WST     # WEST PHARMACEUTICAL SERVICES
+        - WAT     # WATERS CORP
+        - CNC     # CENTENE CORP
+        - HOLX    # HOLOGIC INC
+        - INCY    # INCYTE CORP
+        - COO     # COOPER COS INC/THE
+        - BAX     # BAXTER INTERNATIONAL INC
+        - VTRS    # VIATRIS INC
+        - UHS     # UNIVERSAL HEALTH SERVICES B
+        - SOLV    # SOLVENTUM CORP
+        - MOH     # MOLINA HEALTHCARE INC
+        - RVTY    # REVVITY INC
+        - ALGN    # ALIGN TECHNOLOGY INC
+        - MRNA    # MODERNA INC
+        - HSIC    # HENRY SCHEIN INC
+        - TECH    # BIO TECHNE CORP
+        - CRL     # CHARLES RIVER LABORATORIES
+        - DVA     # DAVITA INC
+
+    Energy_Select_Sector_SPDR_Fund (XLE):
+      enabled: true
+      tickers:
+        - XOM     # EXXON MOBIL CORP
+        - CVX     # CHEVRON CORP
+        - COP     # CONOCOPHILLIPS
+        - EOG     # EOG RESOURCES INC
+        - WMB     # WILLIAMS COS INC
+        - MPC     # MARATHON PETROLEUM CORP
+        - SLB     # SCHLUMBERGER LTD
+        - PSX     # PHILLIPS 66
+        - KMI     # KINDER MORGAN INC
+        - VLO     # VALERO ENERGY CORP
+        - BKR     # BAKER HUGHES CO
+        - OKE     # ONEOK INC
+        - TRGP    # TARGA RESOURCES CORP
+        - OXY     # OCCIDENTAL PETROLEUM CORP
+        - EQT     # EQT CORP
+        - FANG    # DIAMONDBACK ENERGY INC
+        - DVN     # DEVON ENERGY CORP
+        - EXE     # EXPAND ENERGY CORP
+        - HAL     # HALLIBURTON CO
+        - CTRA    # COTERRA ENERGY INC
+        - TPL     # TEXAS PACIFIC LAND CORP
+        - APA     # APA CORP
+
+    Communication_Services_Select_Sector_SPDR_Fund (XLC):
+      enabled: true
+      tickers:
+        - META    # META PLATFORMS INC CLASS A
+        - GOOGL   # ALPHABET INC CL A
+        - GOOG    # ALPHABET INC CL C
+        - NFLX    # NETFLIX INC
+        - WBD     # WARNER BROS DISCOVERY INC
+        - EA      # ELECTRONIC ARTS INC
+        - TTWO    # TAKE TWO INTERACTIVE SOFTWARE
+        - TMUS    # T MOBILE US INC
+        - T       # AT+T INC
+        - VZ      # VERIZON COMMUNICATIONS INC
+        - DIS     # WALT DISNEY CO/THE
+        - CMCSA   # COMCAST CORP CLASS A
+        - LYV     # LIVE NATION ENTERTAINMENT INC
+        - CHTR    # CHARTER COMMUNICATIONS INC A
+        - OMC     # OMNICOM GROUP
+        - TKO     # TKO GROUP HOLDINGS INC
+        - FOXA    # FOX CORP CLASS A
+        - NWSA    # NEWS CORP CLASS A
+        - IPG     # INTERPUBLIC GROUP OF COS INC
+        - MTCH    # MATCH GROUP INC
+        - FOX     # FOX CORP CLASS B
+        - PSKY    # PARAMOUNT SKYDANCE CL B
+        - NWS     # NEWS CORP CLASS B
+        - TTD     # TRADE DESK INC/THE CLASS A
+
+    Consumer_Discretionary_Select_Sector_SPDR_Fund (XLY):
+      enabled: true
+      tickers:
+        - AMZN    # AMAZON.COM INC
+        - TSLA    # TESLA INC
+        - HD      # HOME DEPOT INC
+        - MCD     # MCDONALD'S CORP
+        - BKNG    # BOOKING HOLDINGS INC
+        - TJX     # TJX COMPANIES INC
+        - LOW     # LOWE'S COS INC
+        - SBUX    # STARBUCKS CORP
+        - ORLY    # O'REILLY AUTOMOTIVE INC
+        - DASH    # DOORDASH INC A
+        - NKE     # NIKE INC CL B
+        - RCL     # ROYAL CARIBBEAN CRUISES LTD
+        - AZO     # AUTOZONE INC
+        - HLT     # HILTON WORLDWIDE HOLDINGS INC
+        - MAR     # MARRIOTT INTERNATIONAL CL A
+        - GM      # GENERAL MOTORS CO
+        - ABNB    # AIRBNB INC CLASS A
+        - CMG     # CHIPOTLE MEXICAN GRILL INC
+        - DHI     # DR HORTON INC
+        - ROST    # ROSS STORES INC
+        - F       # FORD MOTOR CO
+        - EBAY    # EBAY INC
+        - YUM     # YUM BRANDS INC
+        - GRMN    # GARMIN LTD
+        - CCL     # CARNIVAL CORP
+        - LEN     # LENNAR CORP A
+        - TSCO    # TRACTOR SUPPLY COMPANY
+        - PHM     # PULTEGROUP INC
+        - EXPE    # EXPEDIA GROUP INC
+        - WSM     # WILLIAMS SONOMA INC
+        - DRI     # DARDEN RESTAURANTS INC
+        - NVR     # NVR INC
+        - ULTA    # ULTA BEAUTY INC
+        - TPR     # TAPESTRY INC
+        - GPC     # GENUINE PARTS CO
+        - LVS     # LAS VEGAS SANDS CORP
+        - LULU    # LULULEMON ATHLETICA INC
+        - APTV    # APTIV PLC
+        - DECK    # DECKERS OUTDOOR CORP
+        - DPZ     # DOMINO'S PIZZA INC
+        - BBY     # BEST BUY CO INC
+        - RL      # RALPH LAUREN CORP
+        - POOL    # POOL CORP
+        - NCLH    # NORWEGIAN CRUISE LINE HOLDINGS
+        - WYNN    # WYNN RESORTS LTD
+        - HAS     # HASBRO INC
+        - KMX     # CARMAX INC
+        - LKQ     # LKQ CORP
+        - MGM     # MGM RESORTS INTERNATIONAL
+        - MHK     # MOHAWK INDUSTRIES INC
+        - CZR     # CAESARS ENTERTAINMENT INC
+
+    Industrial_Select_Sector_SPDR_Fund (XLI):
+      enabled: true
+      tickers:
+        - GE      # GENERAL ELECTRIC
+        - RTX     # RTX CORP
+        - CAT     # CATERPILLAR INC
+        - UBER    # UBER TECHNOLOGIES INC
+        - GEV     # GE VERNOVA INC
+        - BA      # BOEING CO/THE
+        - ETN     # EATON CORP PLC
+        - HON     # HONEYWELL INTERNATIONAL INC
+        - UNP     # UNION PACIFIC CORP
+        - ADP     # AUTOMATIC DATA PROCESSING
+        - DE      # DEERE + CO
+        - PH      # PARKER HANNIFIN CORP
+        - LMT     # LOCKHEED MARTIN CORP
+        - TT      # TRANE TECHNOLOGIES PLC
+        - MMM     # 3M CO
+        - GD      # GENERAL DYNAMICS CORP
+        - WM      # WASTE MANAGEMENT INC
+        - NOC     # NORTHROP GRUMMAN CORP
+        - EMR     # EMERSON ELECTRIC CO
+        - HWM     # HOWMET AEROSPACE INC
+        - TDG     # TRANSDIGM GROUP INC
+        - ITW     # ILLINOIS TOOL WORKS
+        - JCI     # JOHNSON CONTROLS INTERNATIONAL
+        - CTAS    # CINTAS CORP
+        - URI     # UNITED RENTALS INC
+        - UPS     # UNITED PARCEL SERVICE CL B
+        - NSC     # NORFOLK SOUTHERN CORP
+        - CSX     # CSX CORP
+        - PWR     # QUANTA SERVICES INC
+        - CMI     # CUMMINS INC
+        - AXON    # AXON ENTERPRISE INC
+        - FAST    # FASTENAL CO
+        - PCAR    # PACCAR INC
+        - LHX     # L3HARRIS TECHNOLOGIES INC
+        - FDX     # FEDEX CORP
+        - CARR    # CARRIER GLOBAL CORP
+        - RSG     # REPUBLIC SERVICES INC
+        - GWW     # WW GRAINGER INC
+        - AME     # AMETEK INC
+        - PAYX    # PAYCHEX INC
+        - CPRT    # COPART INC
+        - DAL     # DELTA AIR LINES INC
+        - ROK     # ROCKWELL AUTOMATION INC
+        - VRSK    # VERISK ANALYTICS INC
+        - UAL     # UNITED AIRLINES HOLDINGS INC
+        - OTIS    # OTIS WORLDWIDE CORP
+        - XYL     # XYLEM INC
+        - WAB     # WABTEC CORP
+        - IR      # INGERSOLL RAND INC
+        - EFX     # EQUIFAX INC
+        - BR      # BROADRIDGE FINANCIAL SOLUTIONS
+        - ODFL    # OLD DOMINION FREIGHT LINE
+        - VLTO    # VERALTO CORP
+        - DOV     # DOVER CORP
+        - HUBB    # HUBBELL INC
+        - LDOS    # LEIDOS HOLDINGS INC
+        - PNR     # PENTAIR PLC
+        - LII     # LENNOX INTERNATIONAL INC
+        - LUV     # SOUTHWEST AIRLINES CO
+        - J       # JACOBS SOLUTIONS INC
+        - SNA     # SNAP ON INC
+        - EXPD    # EXPEDITORS INTL WASH INC
+        - FTV     # FORTIVE CORP
+        - ROL     # ROLLINS INC
+        - BLDR    # BUILDERS FIRSTSOURCE INC
+        - MAS     # MASCO CORP
+        - CHRW    # C.H. ROBINSON WORLDWIDE INC
+        - ALLE    # ALLEGION PLC
+        - TXT     # TEXTRON INC
+        - IEX     # IDEX CORP
+        - NDSN    # NORDSON CORP
+        - SWK     # STANLEY BLACK + DECKER INC
+        - GNRC    # GENERAC HOLDINGS INC
+        - JBHT    # HUNT (JB) TRANSPORT SVCS INC
+        - DAY     # DAYFORCE INC
+        - PAYC    # PAYCOM SOFTWARE INC
+        - HII     # HUNTINGTON INGALLS INDUSTRIES
+        - AOS     # SMITH (A.O.) CORP
+
+    Utilities_Select_Sector_SPDR_Fund (XLU):
+      enabled: true
+      tickers:
+        - NEE   # NEXTERA ENERGY INC
+        - SO    # SOUTHERN CO/THE
+        - CEG   # CONSTELLATION ENERGY
+        - DUK   # DUKE ENERGY CORP
+        - VST   # VISTRA CORP
+        - AEP   # AMERICAN ELECTRIC POWER
+        - SRE   # SEMPRA
+        - D     # DOMINION ENERGY INC
+        - EXC   # EXELON CORP
+        - XEL   # XCEL ENERGY INC
+        - PEG   # PUBLIC SERVICE ENTERPRISE GROUP
+        - ETR   # ENTERGY CORP
+        - ED    # CONSOLIDATED EDISON INC
+        - WEC   # WEC ENERGY GROUP INC
+        - PCG   # P G + E CORP
+        - NRG   # NRG ENERGY INC
+        - DTE   # DTE ENERGY COMPANY
+        - AWK   # AMERICAN WATER WORKS CO INC
+        - AEE   # AMEREN CORPORATION
+        - PPL   # PPL CORP
+        - ATO   # ATMOS ENERGY CORP
+        - CNP   # CENTERPOINT ENERGY INC
+        - ES    # EVERSOURCE ENERGY
+        - FE    # FIRSTENERGY CORP
+        - EIX   # EDISON INTERNATIONAL
+        - CMS   # CMS ENERGY CORP
+        - NI    # NISOURCE INC
+        - EVRG  # EVERGY INC
+        - LNT   # ALLIANT ENERGY CORP
+        - PNW   # PINNACLE WEST CAPITAL
+        - AES   # AES CORP
+
+    Consumer_Staples_Select_Sector_SPDR_Fund (XLP):
+      enabled: true
+      tickers:
+        - WMT   # WALMART INC
+        - COST  # COSTCO WHOLESALE CORP
+        - PG    # PROCTER + GAMBLE CO/THE
+        - KO    # COCA COLA CO/THE
+        - PM    # PHILIP MORRIS INTERNATIONAL
+        - PEP   # PEPSICO INC
+        - MO    # ALTRIA GROUP INC
+        - MDLZ  # MONDELEZ INTERNATIONAL INC A
+        - CL    # COLGATE PALMOLIVE CO
+        - MNST  # MONSTER BEVERAGE CORP
+        - KMB   # KIMBERLY CLARK CORP
+        - TGT   # TARGET CORP
+        - KR    # KROGER CO
+        - SYY   # SYSCO CORP
+        - KDP   # KEURIG DR PEPPER INC
+        - KVUE  # KENVUE INC
+        - ADM   # ARCHER DANIELS MIDLAND CO
+        - GIS   # GENERAL MILLS INC
+        - HSY   # HERSHEY CO/THE
+        - CHD   # CHURCH + DWIGHT CO INC
+        - DG    # DOLLAR GENERAL CORP
+        - KHC   # KRAFT HEINZ CO/THE
+        - STZ   # CONSTELLATION BRANDS INC A
+        - K     # KELLANOVA
+        - EL    # ESTEE LAUDER COMPANIES CL A
+        - DLTR  # DOLLAR TREE INC
+        - MKC   # MCCORMICK + CO NON VTG SHRS
+        - TSN   # TYSON FOODS INC CL A
+        - CLX   # CLOROX COMPANY
+        - SJM   # JM SMUCKER CO/THE
+        - BG    # BUNGE GLOBAL SA
+        - CAG   # CONAGRA BRANDS INC
+        - TAP   # MOLSON COORS BEVERAGE CO B
+        - LW    # LAMB WESTON HOLDINGS INC
+        - HRL   # HORMEL FOODS CORP
+        - CPB   # THE CAMPBELL S COMPANY
+        - BF.B  # BROWN FORMAN CORP CLASS B
+
+    Real_Estate_Select_Sector_SPDR_Fund (XLRE):
+      enabled: true
+      tickers:
+        - PLD   # PROLOGIS INC
+        - WELL  # WELLTOWER INC
+        - AMT   # AMERICAN TOWER CORP
+        - EQIX  # EQUINIX INC
+        - SPG   # SIMON PROPERTY GROUP INC
+        - DLR   # DIGITAL REALTY TRUST INC
+        - O     # REALTY INCOME CORP
+        - CBRE  # CBRE GROUP INC A
+        - PSA   # PUBLIC STORAGE
+        - CCI   # CROWN CASTLE INC
+        - CSGP  # COSTAR GROUP INC
+        - VICI  # VICI PROPERTIES INC
+        - EXR   # EXTRA SPACE STORAGE INC
+        - VTR   # VENTAS INC
+        - IRM   # IRON MOUNTAIN INC
+        - AVB   # AVALONBAY COMMUNITIES INC
+        - EQR   # EQUITY RESIDENTIAL
+        - SBAC  # SBA COMMUNICATIONS CORP
+        - WY    # WEYERHAEUSER CO
+        - INVH  # INVITATION HOMES INC
+        - ESS   # ESSEX PROPERTY TRUST INC
+        - MAA   # MID AMERICA APARTMENT COMM
+        - KIM   # KIMCO REALTY CORP
+        - ARE   # ALEXANDRIA REAL ESTATE EQUIT
+        - DOC   # HEALTHPEAK PROPERTIES INC
+        - HST   # HOST HOTELS + RESORTS INC
+        - CPT   # CAMDEN PROPERTY TRUST
+        - REG   # REGENCY CENTERS CORP
+        - UDR   # UDR INC
+        - BXP   # BXP INC
+        - FRT   # FEDERAL REALTY INVS TRUST
+
+    Materials_Select_Sector_SPDR_Fund (XLB):
+      enabled: true
+      tickers:
+        - LIN   # LINDE PLC
+        - NEM   # NEWMONT CORP
+        - SHW   # SHERWIN WILLIAMS CO/THE
+        - MLM   # MARTIN MARIETTA MATERIALS
+        - VMC   # VULCAN MATERIALS CO
+        - ECL   # ECOLAB INC
+        - FCX   # FREEPORT MCMORAN INC
+        - APD   # AIR PRODUCTS + CHEMICALS INC
+        - NUE   # NUCOR CORP
+        - DD    # DUPONT DE NEMOURS INC
+        - CTVA  # CORTEVA INC
+        - PPG   # PPG INDUSTRIES INC
+        - IP    # INTERNATIONAL PAPER CO
+        - SW    # SMURFIT WESTROCK PLC
+        - PKG   # PACKAGING CORP OF AMERICA
+        - AMCR  # AMCOR PLC
+        - STLD  # STEEL DYNAMICS INC
+        - DOW   # DOW INC
+        - IFF   # INTL FLAVORS + FRAGRANCES
+        - LYB   # LYONDELLBASELL INDU CL A
+        - BALL  # BALL CORP
+        - CF    # CF INDUSTRIES HOLDINGS INC
+        - AVY   # AVERY DENNISON CORP
+        - MOS   # MOSAIC CO/THE
+        - ALB   # ALBEMARLE CORP
+        - EMN   # EASTMAN CHEMICAL CO
+
+screening:
+  long_lookback_bars: 252
+  mid_lookback_bars: 180
+  short_window_bars: 120
+  short_step_bars: 5
+  alpha: 0.05
+  beta_scale: 0.2
+  use_log_for_ci: false
+
+cooldown:
+  remove_fail_threshold: 5
+  lookback_days_for_remove: 10
+  cooldown_days: 20
+
+output:
+  outdir: "data/pairs_pool"
+
+

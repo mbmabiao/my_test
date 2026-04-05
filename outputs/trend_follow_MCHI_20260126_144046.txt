@@ -1,0 +1,9 @@
+=== Trend Follow (single run) ===
+Ticker: MCHI | Range: 2020-01-01 -> None
+Cash: 10000.00 | Commission: 0.001 | Leverage: 1.0 | Short: True
+Sharpe Ratio (annualized): 0.8845492439691085
+Annualized Return %: 8.943381227817023
+Hit Ratio: 0.38936309914642153
+Max Drawdown %: 27.52
+Calmar Ratio: 0.32498957193638073
+Plot saved -> outputs\trend_follow_MCHI_20260126_144046.png

@@ -1,0 +1,35 @@
+======================================================================
+=== Multi-Asset Trend Following Portfolio ===
+======================================================================
+
+Assets:                 SPY, QQQ, GLD, TLT
+Date Range:             2020-01-01 -> latest
+Starting Cash:          $10,000.00
+Commission:             0.10%
+Short Selling:          Enabled
+
+--- Strategy Parameters ---
+Momentum Months:        6
+EWMA CoM:               60
+Holding Period Days:    21
+Per-Asset Exposure Cap: 2.0x
+Broker Leverage:        5.0x
+Volatility Target:      20.0%
+Signal Long Threshold:  +0.00
+Signal Short Threshold: +0.00
+ATR Period:             14
+ATR Multiplier:         3.0
+
+--- Performance Metrics ---
+Sharpe Ratio (ann.):    -2.922
+Annualized Return:      -6.04%
+Total Return:           -37.68%
+Hit Ratio (trades):     36.63%  (74/202 trades)
+Max Drawdown:           31.46%
+Calmar Ratio:           -0.192
+
+--- Output Files ---
+Chart:                  outputs/portfolio_SPY_QQQ_GLD_TLT_20260128_011259.png
+Excel:                  outputs/portfolio_SPY_QQQ_GLD_TLT_20260128_011259.xlsx
+
+======================================================================

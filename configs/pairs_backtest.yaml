@@ -1,0 +1,58 @@
+# ---------- 回测时间与交易参数 ----------
+start: "2024-01-01"
+end: "2024-12-31"                  # 或 "2025-09-10"
+cash: 10000
+commission: 0.008
+use_coc: true              # Cheat-On-Close，建议日频开启
+sizer: none                # 你的策略用 order_target_percent，默认 none 即可
+sizer_kwargs: {}           # 若用 percent/fixed 才需要
+pool:
+  current_csv: "data/pairs_pool/current.csv"
+  use_current_csv: False
+
+
+# ---------- 股票/ETF 池与组合 ----------
+universe:
+#  combo_size: 2            # 2 = pairs; can be 3/4… (strategy must support)
+  #explicit_combos: [['KEY','KKR'],['CCL','EXPE'],['CHTR','MTCH'],['DAY','GWW'],['CCL','EXPE'],['DAY','ROK'],['CHTR','MTCH'],['DAY','ETN'],['CPRT','JBHT'],['CSX','EFX'],['HD','LVS'],['FI','RF'],['CHTR','MTCH'],['DAY','ETN'],['META','PSKY'],['CPRT','ODFL'],['DAY','ROK'],['DAY','WM'],['SHW','SW']]
+  explicit_combos: [['DASH','DECK'],['DAY','ODFL'],['DAY','NOC'],['DAY','GD'],['TPR','YUM']]
+  # Optional explicit combos, e.g., [["MSFT","AAPL"], ["GOOG","META"]]
+#  groups:
+#    test:
+#      enabled: true
+#      tickers:
+#        - QCOM
+#        - NXPI
+
+# ---------- 策略与参数网格 ----------
+strategy:
+  name: "PairTrading"      # 当前固定使用 strategies.pairs.PairTrading
+  params:
+    lookback: [20,40,60] #[20,40]
+    entry: [2.5,3.0]
+    exit: [0.5] #[0.0, 0.5]
+    stop_z: [4.5,5.0,5.5] #[4.0, 5.0]
+#    stop_pnl_pct: -0.05 #（-5%）
+#    max_holding_bars: 40 #40
+    dynamic_hedge: [true]
+    hedge_lookback: [120] #[60, 120]
+    hedge_freq: [5]
+    #ci_test: ["eg"]        # "eg" 或 "adf"
+    ci_lookback: [120] #[140, 150] 协整检测时间长度窗口
+    ci_alpha: [0.05] #显著性阈值
+    ci_freq: [5] #多久检测一次协整
+    ci_confirm: [2] #多少次协整失败则判定破裂
+    breakdown_exit: [false] #破裂时是否强制平仓
+    cooldown_bars: [10] #[10, 40] 破裂后冷静期，禁止开仓
+    gross_exposure: [1.0]
+
+# ---------- 结果排序 ----------
+selection:
+  order_by: ["sharpe_a", "rnorm100"]    # 降序；将对全部结果按此排序
+
+# ---------- 输出 ----------
+output:
+  outdir: "outputs"        # 会自动创建时间戳子目录
+  save_raw_csv: true
+  save_markdown: false
+  save_html: true

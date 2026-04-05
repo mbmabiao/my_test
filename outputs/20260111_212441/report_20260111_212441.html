@@ -1,0 +1,74 @@
+<h1>TrendFollowing Batch Backtest Report (20260111_212441)</h1>
+<p>Total runs: <b>1</b> | Unique tickers: <b>1</b></p>
+<h2>All Results (sorted)</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>ticker</th>
+      <th>sharpe_a</th>
+      <th>rnorm100</th>
+      <th>max_drawdown_pct</th>
+      <th>trades_total</th>
+      <th>wins</th>
+      <th>losses</th>
+      <th>pnl_total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SPY</td>
+      <td>-0.501153</td>
+      <td>-32.963597</td>
+      <td>94.554493</td>
+      <td>1</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Raw Config</h2>
+<pre>cash: 100000
+commission: 0.001
+data_extra_pad_days: 30
+data_trading_to_calendar_ratio: 1.7
+end: '2024-12-31'
+output:
+  outdir: outputs
+  save_html: true
+  save_markdown: true
+  save_raw_csv: true
+selection:
+  order_by:
+  - sharpe_a
+  - rnorm100
+start: '2022-01-01'
+strategy:
+  name: TrendFollowing
+  params:
+    exposure_cap:
+    - 2.0
+    trading_days_per_year:
+    - 261
+    volatility_target:
+    - 0.4
+  ranges:
+    ewma_com_days:
+      start: 60
+      step: 0
+      stop: 60
+    holding_period_days:
+      start: 30
+      step: 0
+      stop: 30
+    momentum_lookback_months:
+      start: 3
+      step: 0
+      stop: 3
+trading_days_per_month: 21
+universe:
+  combo_size: 1
+  tickers:
+  - SPY
+use_coc: true
+</pre>

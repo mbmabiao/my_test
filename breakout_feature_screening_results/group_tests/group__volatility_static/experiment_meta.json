@@ -1,0 +1,14 @@
+{
+  "experiment_name": "group__volatility_static",
+  "num_features": 6,
+  "feature_columns": [
+    "atr_ratio",
+    "std_ret_10",
+    "std_ret_20",
+    "bb_width",
+    "range_10",
+    "range_20"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.3
+}

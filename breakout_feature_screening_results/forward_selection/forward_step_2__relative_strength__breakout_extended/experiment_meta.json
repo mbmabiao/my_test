@@ -1,0 +1,21 @@
+{
+  "experiment_name": "forward_step_2__relative_strength__breakout_extended",
+  "num_features": 13,
+  "feature_columns": [
+    "rs_5_vs_benchmark",
+    "rs_20_vs_benchmark",
+    "rs_60_vs_benchmark",
+    "relative_price_to_benchmark",
+    "bm_close_to_ma20",
+    "bm_close_to_ma60",
+    "breakout_pct_high_60",
+    "breakout_pct_high_120",
+    "is_close_breakout_60",
+    "is_close_breakout_120",
+    "dist_to_high_10",
+    "dist_to_high_60",
+    "dist_to_low_20"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.35
+}

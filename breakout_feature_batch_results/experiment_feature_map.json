@@ -1,0 +1,169 @@
+{
+  "baseline_breakout": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20"
+  ],
+  "breakout_plus_volume_confirm_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "vol_ratio_20",
+    "vol_zscore_20"
+  ],
+  "breakout_plus_trend_context_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "close_to_ma20",
+    "close_to_ma60",
+    "ma10_to_ma20",
+    "slope_ma20"
+  ],
+  "breakout_plus_volatility_compression_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "atr_ratio",
+    "std_ret_10",
+    "bb_width"
+  ],
+  "breakout_plus_relative_strength_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "rs_20_vs_benchmark",
+    "relative_price_to_benchmark"
+  ],
+  "breakout_plus_volume_confirm_compact_plus_trend_context_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "vol_ratio_20",
+    "vol_zscore_20",
+    "close_to_ma20",
+    "close_to_ma60",
+    "ma10_to_ma20",
+    "slope_ma20"
+  ],
+  "breakout_plus_volume_confirm_compact_plus_volatility_compression_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "vol_ratio_20",
+    "vol_zscore_20",
+    "atr_ratio",
+    "std_ret_10",
+    "bb_width"
+  ],
+  "breakout_plus_volume_confirm_compact_plus_relative_strength_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "vol_ratio_20",
+    "vol_zscore_20",
+    "rs_20_vs_benchmark",
+    "relative_price_to_benchmark"
+  ],
+  "breakout_plus_trend_context_compact_plus_volatility_compression_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "close_to_ma20",
+    "close_to_ma60",
+    "ma10_to_ma20",
+    "slope_ma20",
+    "atr_ratio",
+    "std_ret_10",
+    "bb_width"
+  ],
+  "breakout_plus_trend_context_compact_plus_relative_strength_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "close_to_ma20",
+    "close_to_ma60",
+    "ma10_to_ma20",
+    "slope_ma20",
+    "rs_20_vs_benchmark",
+    "relative_price_to_benchmark"
+  ],
+  "breakout_plus_volatility_compression_compact_plus_relative_strength_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "atr_ratio",
+    "std_ret_10",
+    "bb_width",
+    "rs_20_vs_benchmark",
+    "relative_price_to_benchmark"
+  ],
+  "breakout_plus_volume_confirm_compact_plus_trend_context_compact_plus_volatility_compression_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "vol_ratio_20",
+    "vol_zscore_20",
+    "close_to_ma20",
+    "close_to_ma60",
+    "ma10_to_ma20",
+    "slope_ma20",
+    "atr_ratio",
+    "std_ret_10",
+    "bb_width"
+  ],
+  "breakout_plus_volume_confirm_compact_plus_trend_context_compact_plus_relative_strength_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "vol_ratio_20",
+    "vol_zscore_20",
+    "close_to_ma20",
+    "close_to_ma60",
+    "ma10_to_ma20",
+    "slope_ma20",
+    "rs_20_vs_benchmark",
+    "relative_price_to_benchmark"
+  ],
+  "breakout_plus_volume_confirm_compact_plus_volatility_compression_compact_plus_relative_strength_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "vol_ratio_20",
+    "vol_zscore_20",
+    "atr_ratio",
+    "std_ret_10",
+    "bb_width",
+    "rs_20_vs_benchmark",
+    "relative_price_to_benchmark"
+  ],
+  "breakout_plus_trend_context_compact_plus_volatility_compression_compact_plus_relative_strength_compact": [
+    "breakout_pct_high_10",
+    "breakout_pct_high_20",
+    "is_close_breakout_20",
+    "dist_to_high_20",
+    "close_to_ma20",
+    "close_to_ma60",
+    "ma10_to_ma20",
+    "slope_ma20",
+    "atr_ratio",
+    "std_ret_10",
+    "bb_width",
+    "rs_20_vs_benchmark",
+    "relative_price_to_benchmark"
+  ]
+}

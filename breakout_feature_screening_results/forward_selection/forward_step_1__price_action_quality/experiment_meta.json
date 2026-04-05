@@ -1,0 +1,17 @@
+{
+  "experiment_name": "forward_step_1__price_action_quality",
+  "num_features": 9,
+  "feature_columns": [
+    "body_pct",
+    "upper_wick_pct",
+    "lower_wick_pct",
+    "close_pos",
+    "is_bullish",
+    "is_bullish_breakout",
+    "breakout_close_strength",
+    "breakout_body_strength",
+    "breakout_upper_wick_penalty"
+  ],
+  "scale_pos_weight": 1.972179289026275,
+  "best_valid_threshold": 0.3
+}
